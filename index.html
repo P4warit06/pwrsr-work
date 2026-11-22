@@ -6,8 +6,8 @@
   <meta http-equiv="Content-Security-Policy"
         content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src https://api.github.com; img-src 'self' data: https://avatars.githubusercontent.com; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#e9edf3" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0c1118" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
   <title>pwrsr-work</title>
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -16,9 +16,9 @@
 </head>
 <body>
 <div class="shell">
-  <header class="topbar">
+  <header class="topbar float">
     <div class="brand">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="6.5" fill="currentColor" opacity=".16"/><rect x="1.5" y="1.5" width="21" height="21" rx="6.5" fill="none" stroke="currentColor" stroke-opacity=".35"/><path d="M7.5 9l3 3-3 3M12.5 15.5h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span id="brand-orb" class="orb" aria-hidden="true"></span>
       pwrsr-work
     </div>
     <div class="top-actions">
@@ -81,7 +81,7 @@
         งานทั้งหมด
       </button>
       <div id="detail"></div>
-      <form id="composer" class="composer">
+      <form id="composer" class="composer float">
         <div class="seg" role="radiogroup" aria-label="โหมด">
           <label><input type="radio" name="reply-mode" value="code" checked><span>แก้โค้ด</span></label>
           <label><input type="radio" name="reply-mode" value="ask"><span>ถาม</span></label>
