@@ -1,24 +1,27 @@
 <!doctype html>
-<html lang="th">
+<html lang="th" class="m-enter">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta http-equiv="Content-Security-Policy"
-        content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src https://api.github.com; img-src 'self' data: https://avatars.githubusercontent.com; base-uri 'none'; form-action 'none'">
+        content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src https://api.github.com; img-src 'self' data: https://avatars.githubusercontent.com; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="no-referrer">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#eef0f3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0d14" media="(prefers-color-scheme: dark)">
   <title>pwrsr-work</title>
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400..700&family=Funnel+Sans:wght@400..600&family=DM+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="shell">
-  <header class="topbar float">
+  <header class="topbar">
     <div class="brand">
-      <span id="brand-orb" class="orb" aria-hidden="true"></span>
+      <span id="brand-orb" class="mark" aria-hidden="true"></span>
       pwrsr-work
     </div>
     <div class="top-actions">
@@ -32,6 +35,7 @@
   </header>
 
   <nav class="tabs" role="tablist">
+    <span class="tab-ind" aria-hidden="true"></span>
     <button class="tab active" data-view="tasks">งาน</button>
     <button class="tab" data-view="new">สั่งงาน</button>
     <button class="tab" data-view="runs">Runs</button>
@@ -62,7 +66,7 @@
         <p>token นี้ใช้แค่ในหน้าเว็บ ส่วนการ push ไป repo อื่นใช้ secret <code>AGENT_GH_TOKEN</code> ของ hub แยกต่างหาก</p>
       </details>
       <div class="row">
-        <button id="btn-save" class="primary">บันทึก</button>
+        <button id="btn-save" class="primary">บันทึก <svg class="m-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
         <button id="btn-forget" class="danger">ลบ token จากเครื่องนี้</button>
       </div>
       </div>
@@ -81,7 +85,7 @@
         งานทั้งหมด
       </button>
       <div id="detail"></div>
-      <form id="composer" class="composer float">
+      <form id="composer" class="composer">
         <div class="seg" role="radiogroup" aria-label="โหมด">
           <label><input type="radio" name="reply-mode" value="code" checked><span>แก้โค้ด</span></label>
           <label><input type="radio" name="reply-mode" value="ask"><span>ถาม</span></label>
@@ -119,7 +123,7 @@
           <textarea id="in-body" rows="7" placeholder="ไฟล์ไหน, ผลที่ต้องการ, ข้อห้าม, ต้องมี test อะไรบ้าง"></textarea>
         </label>
         <p class="muted">สร้างเป็น Issue ใน hub แล้ว GitHub Actions จะเริ่มทำงาน (ประมาณ 5–30 นาที) สั่งได้หลายงานพร้อมกัน แต่ละงานรันแยกกัน</p>
-        <button class="primary" type="submit">สั่งงาน</button>
+        <button class="primary" type="submit">สั่งงาน <svg class="m-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
       </form>
     </section>
 
